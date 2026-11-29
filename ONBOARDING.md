@@ -18,6 +18,7 @@ This sheet is designed to help onboard new learners into the course.
 
 ## 🗓️ Day-wise Video Links
 
+
 | Day | Topic / Pattern                                        | Video Link                                                                                                     | ✅ Done |
 | --- | ------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- | ------ |
 | 1   | 485.1 Max Consecutive Ones (Theory)                    | [🎥 Watch Video](https://www.youtube.com/watch?v=4UbULlkevGs&list=PLVItHqpXY_DB7iHw9Qc5CgCOrlkdDpy_u)          | ☐      |
